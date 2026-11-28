@@ -108,6 +108,22 @@ def verified(prop, num, street):
             "source": "deeds (ErfCheck)", "checked": time.strftime("%Y-%m-%d")}
 
 
+def mismatch(prop, num, street):
+    """Why a record was refused. Printed, never stored: the guard's reasons are how we
+    learn whether it is too strict."""
+    if not prop:
+        return "no record"
+    li = prop.get("latest") or {}
+    addr = prop.get("address") or {}
+    if not li.get("lastSoldPrice"):
+        return f"no sale on file (year {li.get('lastSoldYear')})"
+    if norm(addr.get("streetNumber")) != norm(num):
+        return f"street number {addr.get('streetNumber')} != {num}"
+    if not same_street(addr.get("street"), street):
+        return f"street {addr.get('street')!r} != {street!r}"
+    return f"category {li.get('category')}"
+
+
 def crawl(budget=20, for_hours=0):
     listings = json.loads((HERE / "listings.json").read_text())["listings"]
     sold = json.loads(OUT.read_text()) if OUT.exists() else {}
@@ -126,7 +142,7 @@ def crawl(budget=20, for_hours=0):
         jobs.append((l, c))
     jobs.sort(key=lambda j: -(j[0].get("price") or 0))
 
-    spent = 0
+    spent, streak = 0, 0
     for l, (num, street) in jobs:
         if spent >= budget:
             break
@@ -142,6 +158,10 @@ def crawl(budget=20, for_hours=0):
             continue
         throttled, wait = capped(events)
         if throttled:
+            streak += 1
+            if streak >= 3:                          # window is not resetting: stop rather than spin
+                print("  still capped after three waits; stopping")
+                break
             deadline = time.time() + for_hours * 3600
             if time.time() + wait > deadline:
                 MISSES.unlink(missing_ok=True)      # stale misses may have been throttles, not absences
@@ -151,6 +171,7 @@ def crawl(budget=20, for_hours=0):
             print(f"  hourly cap; sleeping {wait // 60} min for the next window")
             time.sleep(wait)
             continue
+        streak = 0
         hit = verified(prop, num, street)
         if hit:
             hit["suburb"] = l["suburb"]
@@ -160,7 +181,7 @@ def crawl(budget=20, for_hours=0):
             print(f"  {l['address']} ({l['suburb']}): R{hit['price']:,} ({hit['year']}) "
                   f"vs ask R{l['price']:,}")
         else:
-            reason = "no record" if not prop else "not a verified house match"
+            reason = mismatch(prop, num, street)
             misses.add(key)
             MISSES.write_text(json.dumps(sorted(misses), indent=1))
             print(f"  - {l['address']} ({l['suburb']}): {reason}")

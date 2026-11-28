@@ -8,5 +8,95 @@
   "source": "deeds (ErfCheck)",
   "suburb": "Camps Bay",
   "year": 2017
+ },
+ "Constantia|17 Ou Wingerd Road": {
+  "address": "17 Ou Wingerd Road",
+  "checked": "2026-11-28",
+  "erf": 1137,
+  "price": 27000000,
+  "size": 6052,
+  "source": "deeds (ErfCheck)",
+  "suburb": "Constantia",
+  "year": 2023
+ },
+ "Constantia|2 Glen Avenue": {
+  "address": "2 Glen Avenue",
+  "checked": "2026-11-28",
+  "erf": 13206,
+  "price": 5000000,
+  "size": 1350,
+  "source": "deeds (ErfCheck)",
+  "suburb": "Constantia",
+  "year": 2007
+ },
+ "Constantia|6 Ladies Mile Road": {
+  "address": "6 Ladies Mile Road",
+  "checked": "2026-11-28",
+  "erf": 2315,
+  "price": 14600000,
+  "size": 4059,
+  "source": "deeds (ErfCheck)",
+  "suburb": "Constantia",
+  "year": 2024
+ },
+ "Fresnaye|7 Branksome Avenue": {
+  "address": "7 Branksome Avenue",
+  "checked": "2026-11-28",
+  "erf": 854,
+  "price": 2500000,
+  "size": 381,
+  "source": "deeds (ErfCheck)",
+  "suburb": "Fresnaye",
+  "year": 2004
+ },
+ "Green Point|3 Romney Street": {
+  "address": "3 Romney Street",
+  "checked": "2026-11-28",
+  "erf": 1402,
+  "price": 15100000,
+  "size": 441,
+  "source": "deeds (ErfCheck)",
+  "suburb": "Green Point",
+  "year": 2023
+ },
+ "Green Point|97 High Level Road": {
+  "address": "97 High Level Road",
+  "checked": "2026-11-28",
+  "erf": 133,
+  "price": 1400000,
+  "size": 490,
+  "source": "deeds (ErfCheck)",
+  "suburb": "Green Point",
+  "year": 2003
+ },
+ "Llandudno|34 Sunset Avenue": {
+  "address": "34 Sunset Avenue",
+  "checked": "2026-11-28",
+  "erf": 2335,
+  "price": 28800000,
+  "size": 991,
+  "source": "deeds (ErfCheck)",
+  "suburb": "Llandudno",
+  "year": 2026
+ },
+ "Rondebosch|59 Sandown Road": {
+  "address": "59 Sandown Road",
+  "checked": "2026-11-28",
+  "erf": 47668,
+  "price": 475000,
+  "size": 1051,
+  "source": "deeds (ErfCheck)",
+  "suburb": "Rondebosch",
+  "year": 1994
+ },
+ "Sea Point|29 Oldfield Rd": {
+  "address": "29 Oldfield Rd",
+  "checked": "2026-11-28",
+  "erf": 360,
+  "price": 39100000,
+  "size": 372,
+  "source": "deeds (ErfCheck)",
+  "suburb": "Sea Point",
+  "year": 2024
  }
 }

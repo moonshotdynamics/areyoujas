@@ -2,11 +2,11 @@
  "generated": "2026-11-28",
  "stats": {
   "scanned": 3855,
-  "listings": 2,
-  "matched": 2,
-  "suburbs": 2,
-  "biggest_jump": 173,
-  "median_ask": 34995000
+  "listings": 9,
+  "matched": 9,
+  "suburbs": 7,
+  "biggest_jump": 3689,
+  "median_ask": 21999999
  },
  "listings": [
   {
@@ -33,6 +33,29 @@
    "url": "https://www.property24.com/for-sale/rondebosch/cape-town/western-cape/8682/117843182"
   },
   {
+   "id": "117574548",
+   "price": 18000000,
+   "address": "59 Sandown Road",
+   "title": "6 Bedroom House",
+   "image": "https://images.prop24.com/385684256/Crop600x400",
+   "beds": 6,
+   "baths": null,
+   "garages": null,
+   "parking": 6,
+   "ptype": null,
+   "listed": null,
+   "erf": null,
+   "slug": "rondebosch",
+   "suburb": "Rondebosch",
+   "kind": "House",
+   "sold": 475000,
+   "sold_year": 1994,
+   "jump": 3689,
+   "per_year": 115,
+   "sold_source": "deeds (ErfCheck)",
+   "url": "https://www.property24.com/for-sale/rondebosch/cape-town/western-cape/8682/117574548"
+  },
+  {
    "id": "117613806",
    "price": 34995000,
    "address": "62 Geneva Drive",
@@ -49,6 +72,114 @@
    "per_year": 17,
    "sold_source": "deeds (ErfCheck)",
    "url": "https://www.property24.com/for-sale/rondebosch/cape-town/western-cape/8682/117613806"
+  },
+  {
+   "id": "117644104",
+   "price": 26500000,
+   "address": "6 Ladies Mile Road",
+   "suburb": "Constantia",
+   "kind": "House",
+   "title": "6 Bedroom House",
+   "image": "https://images.prop24.com/387009727/Crop600x400",
+   "beds": 6,
+   "baths": null,
+   "parking": 2,
+   "sold": 14600000,
+   "sold_year": 2024,
+   "jump": 82,
+   "per_year": 41,
+   "sold_source": "deeds (ErfCheck)",
+   "url": "https://www.property24.com/for-sale/rondebosch/cape-town/western-cape/8682/117644104"
+  },
+  {
+   "id": "117640833",
+   "price": 22950000,
+   "address": "7 Branksome Avenue",
+   "suburb": "Fresnaye",
+   "kind": "House",
+   "title": "5 Bedroom House",
+   "image": "https://images.prop24.com/386949380/Crop600x400",
+   "beds": 5,
+   "baths": 4,
+   "parking": 2,
+   "sold": 2500000,
+   "sold_year": 2004,
+   "jump": 818,
+   "per_year": 37,
+   "sold_source": "deeds (ErfCheck)",
+   "url": "https://www.property24.com/for-sale/rondebosch/cape-town/western-cape/8682/117640833"
+  },
+  {
+   "id": "117710252",
+   "price": 17500000,
+   "address": "97 High Level Road",
+   "suburb": "Green Point",
+   "kind": "House",
+   "title": "4 Bedroom House",
+   "image": "https://images.prop24.com/388228892/Crop600x400",
+   "beds": 4,
+   "baths": null,
+   "parking": 5,
+   "sold": 1400000,
+   "sold_year": 2003,
+   "jump": 1150,
+   "per_year": 50,
+   "sold_source": "deeds (ErfCheck)",
+   "url": "https://www.property24.com/for-sale/rondebosch/cape-town/western-cape/8682/117710252"
+  },
+  {
+   "id": "117305390",
+   "price": 19500000,
+   "address": "3 Romney Street",
+   "suburb": "Green Point",
+   "kind": "House",
+   "title": "10 Bedroom House",
+   "image": "https://images.prop24.com/373194772/Crop600x400",
+   "beds": 10,
+   "baths": 10,
+   "parking": null,
+   "sold": 15100000,
+   "sold_year": 2023,
+   "jump": 29,
+   "per_year": 10,
+   "sold_source": "deeds (ErfCheck)",
+   "url": "https://www.property24.com/for-sale/rondebosch/cape-town/western-cape/8682/117305390"
+  },
+  {
+   "id": "115575886",
+   "price": 29950000,
+   "address": "34 Sunset Avenue",
+   "suburb": "Llandudno",
+   "kind": "House",
+   "title": "5 Bedroom House",
+   "image": "https://images.prop24.com/351173785/Crop600x400",
+   "beds": 5,
+   "baths": 3,
+   "parking": 2,
+   "sold": 28800000,
+   "sold_year": 2026,
+   "jump": 4,
+   "per_year": 4,
+   "sold_source": "deeds (ErfCheck)",
+   "url": "https://www.property24.com/for-sale/rondebosch/cape-town/western-cape/8682/115575886"
+  },
+  {
+   "id": "117207592",
+   "price": 21999999,
+   "address": "29 Oldfield Rd",
+   "suburb": "Sea Point",
+   "kind": "House",
+   "title": "6 Bedroom House",
+   "image": "https://images.prop24.com/388355727/Crop600x400",
+   "beds": 6,
+   "baths": 6,
+   "parking": 2,
+   "sold": 39100000,
+   "sold_year": 2024,
+   "jump": -44,
+   "per_year": -22,
+   "sold_source": "deeds (ErfCheck)",
+   "url": "https://www.property24.com/for-sale/rondebosch/cape-town/western-cape/8682/117207592"
   }
  ],
  "sold": [
@@ -67,6 +198,14 @@
    "source": "greeff sold"
   },
   {
+   "address": "SEA POINT|29 OLDFIELD RD",
+   "price": 39100000,
+   "year": 2024,
+   "size": 372,
+   "suburb": "Sea Point",
+   "source": "deeds (ErfCheck)"
+  },
+  {
    "address": "CONSTANTIA|16A BORDEAUX AVENUE",
    "price": 29950000,
    "year": null,
@@ -79,6 +218,14 @@
    "year": null,
    "suburb": "Constantia",
    "source": "greeff sold"
+  },
+  {
+   "address": "LLANDUDNO|34 SUNSET AVENUE",
+   "price": 28800000,
+   "year": 2026,
+   "size": 991,
+   "suburb": "Llandudno",
+   "source": "deeds (ErfCheck)"
   },
   {
    "address": "RONDEBOSCH|29 BONAIR ROAD",
@@ -137,11 +284,27 @@
    "source": "realestateinsider"
   },
   {
+   "address": "GREEN POINT|3 ROMNEY STREET",
+   "price": 15100000,
+   "year": 2023,
+   "size": 441,
+   "suburb": "Green Point",
+   "source": "deeds (ErfCheck)"
+  },
+  {
    "address": "BISHOPSCOURT|2 CANNERY ROW",
    "price": 14995000,
    "year": null,
    "suburb": "Bishopscourt",
    "source": "greeff sold"
+  },
+  {
+   "address": "CONSTANTIA|6 LADIES MILE ROAD",
+   "price": 14600000,
+   "year": 2024,
+   "size": 4059,
+   "suburb": "Constantia",
+   "source": "deeds (ErfCheck)"
   },
   {
    "address": "RONDEBOSCH|84 SANDOWN ROAD",
@@ -1210,6 +1373,14 @@
    "source": "realestateinsider"
   },
   {
+   "address": "FRESNAYE|7 BRANKSOME AVENUE",
+   "price": 2500000,
+   "year": 2004,
+   "size": 381,
+   "suburb": "Fresnaye",
+   "source": "deeds (ErfCheck)"
+  },
+  {
    "address": "WOODSTOCK|602 THE IRON WORKS 3 ARMADALE STREET",
    "price": 2150000,
    "year": null,
@@ -1239,11 +1410,27 @@
    "source": "greeff sold"
   },
   {
+   "address": "GREEN POINT|97 HIGH LEVEL ROAD",
+   "price": 1400000,
+   "year": 2003,
+   "size": 490,
+   "suburb": "Green Point",
+   "source": "deeds (ErfCheck)"
+  },
+  {
    "address": "STEENBERG|61 SONATA",
    "price": 1050000,
    "year": null,
    "suburb": "Steenberg",
    "source": "greeff sold"
+  },
+  {
+   "address": "RONDEBOSCH|59 SANDOWN ROAD",
+   "price": 475000,
+   "year": 1994,
+   "size": 1051,
+   "suburb": "Rondebosch",
+   "source": "deeds (ErfCheck)"
   }
  ]
 }
